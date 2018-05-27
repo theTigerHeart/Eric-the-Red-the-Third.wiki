@@ -11,4 +11,3 @@ The final features we're looking to have:
 * -A randomly generated timed survival mode
 * -A level editor, ideally with Steam workshop integration (though that's for further down the line)* 
 
-Will and I will write out instructions for setting up Unity and Github, as well as using them, here.
